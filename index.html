@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset = "UTF-8">
+        <title> NetsNuts </title>
+        <style>
+            body{
+                margin : 0;
+                font-family: Arial, Helvetica, sans-serif;
+                background-color: lightcoral;
+            }
+
+            header, footer {
+                background-color: blue;
+                color: antiquewhite;
+                padding: 10px;
+                text-align: center;
+            }
+
+            nav {
+                background-color: aquamarine;
+                justify-content: space-around;
+                display: flex;
+
+            }
+
+            nav a:hover{
+                background-color: bisque;
+            }
+            .container {
+                display : flex;
+                padding: 20px;
+            }
+
+            .left-frame, .right-frame{
+                flex: 1;
+                padding: 20px;
+                border: 1px solid black;
+                margin: 5px;
+            }
+
+            .left-frame img{
+                width: 100%;
+                margin-bottom: 10px;
+            }
+
+            .footer-details{
+                font-size: 14px;
+            }
+            </style>
+            </head>
+
+            <body>
+                <header>
+                    <img src="logo.png" alt = "logo" height="40" style="vertical-align: middle;">
+                    <h1 style="display: inline;"> Tomato </h1>
+                    </header>
+                <nav>
+                    <a href="color.html">Color</a>
+                    <a href="shape.html">Shape</a>
+                    <a href="inside.html">Inside</a>
+                    <a href="Quoto.html">Quote of the day</a>
+                </nav>
+                <div class="container">
+                    <div class="left-frame">
+                        <img src="img1.png">
+                        <img src="img2.jpeg">
+                        <img src="img3.jpg">
+
+                        <p><a href="timetable.html">View the tomato timetable</a></p>
+                    </div>
+
+                    <div class="right-frame">
+                        <h2>Vegestration Formie</h2>
+                        <form action="submit.html" method="POST">
+                            <lable>Name: </lable><br>
+                            <input type="text" name="name" placeholder="Enter tomato's name" required><br><br>
+
+                            <label>Number</label><br>
+                            <input type="text" placeholder="Enter no. of tomatoes" name="number"><br><br>
+
+                            <button type="submit">Submito</button>
+                            <button type="reset">Reseto</button>
+                            <button onclick="window.location.href='exixting.html'" type="button">Existing Tomato</button>
+                        </form>
+
+                    </div>
+                </div>
+
+                <footer>
+                    <div class="footer-details">
+                        Neti ji *  The Goato Tomato * 6305780615
+                    </div>
+                </footer>
+                </body>
+                </html>
+
